@@ -365,11 +365,13 @@ a.work-tile:focus-visible{outline:3px solid #ac885c;outline-offset:3px}
 </section>
 <section id="panel-games-online" class="collection-panel" role="tabpanel" aria-labelledby="tab-games-online" tabindex="0" hidden>
  <div class="collection-intro">
-  <div><div class="eyebrow"><i></i>06 / Games Online / Poster Collection</div><h1 class="collection-title">Worlds of<br><em>imagination.</em></h1><p class="collection-lead">15 poster game với những thế giới, nhân vật và phong cách minh họa đầy cá tính. Chọn một poster để xem lớn hoặc tải ảnh gốc.</p></div>
-  <aside class="collection-aside"><strong>Every game, a new world.</strong>Character art · Fantasy · Adventure<br><br>15 posters / PNG / Square format</aside>
+  <div><div class="eyebrow"><i></i>06 / Games Online / Poster Collection</div><h1 class="collection-title">Worlds of<br><em>imagination.</em></h1><p class="collection-lead">15 poster game và 26 banner với những thế giới, nhân vật và phong cách minh họa đầy cá tính. Chọn một ảnh để xem lớn hoặc tải ảnh gốc.</p></div>
+  <aside class="collection-aside"><strong>Every game, a new world.</strong>Character art · Fantasy · Adventure<br><br>15 posters · 26 banners / PNG</aside>
  </div>
- <div class="toolbar"><div class="toolbarLeft"><span class="sectionindex">01—15</span><span class="sectionname">Games Online Gallery</span></div><div class="toolbarRight">XEM LỚN ↗ &nbsp;·&nbsp; TẢI ẢNH GỐC PNG</div></div>
+ <div class="toolbar"><div class="toolbarLeft"><span class="sectionindex">01—15</span><span class="sectionname">Games Online Gallery 1</span></div><div class="toolbarRight">XEM LỚN ↗ &nbsp;·&nbsp; TẢI ẢNH GỐC PNG</div></div>
  <div id="games-grid" class="grid games-grid" aria-label="15 online game posters"></div>
+ <div class="toolbar games-gallery-two-toolbar"><div class="toolbarLeft"><span class="sectionindex">01—26</span><span class="sectionname">Games Online Gallery 2</span></div><div class="toolbarRight">BANNER ARTWORK ↗ &nbsp;·&nbsp; TẢI ẢNH GỐC PNG</div></div>
+ <div id="games-banner-grid" class="games-banner-grid" aria-label="26 game banner artworks"></div>
 </section>
 <section id="panel-other-designs" class="collection-panel" role="tabpanel" aria-labelledby="tab-other-designs" tabindex="0" hidden>
 <div class="collection-intro">
@@ -643,7 +645,7 @@ var svg=design(b),blob=new Blob([svg],{type:'image/svg+xml;charset=utf-8'}),u=UR
      tab.tabIndex=on?0:-1;
    });
    panels.forEach(function(panel,i){panel.hidden=keys[i]!==chosen});
-   if(counter)counter.textContent=chosen==='jewelry'?'13 JEWELRY VISUALS':chosen==='automotive'?'10 AUTOMOTIVE POSTERS':chosen==='fnb'?'4 F&B POSTERS':chosen==='other-designs'?'OTHER DESIGN MATERIALS':chosen==='games-online'?'15 GAME POSTERS':'SAAS BRAND KIT / FIGMA';
+   if(counter)counter.textContent=chosen==='jewelry'?'13 JEWELRY VISUALS':chosen==='automotive'?'10 AUTOMOTIVE POSTERS':chosen==='fnb'?'4 F&B POSTERS':chosen==='other-designs'?'OTHER DESIGN MATERIALS':chosen==='games-online'?'15 GAME POSTERS + 26 BANNERS':'SAAS BRAND KIT / FIGMA';
    document.title=tabNames[chosen]+' — Design Studies';
    if(updateHash&&window.history&&window.history.replaceState)window.history.replaceState(null,'','#'+chosen);
    if(scrollTop)window.scrollTo({top:0,behavior:'auto'});

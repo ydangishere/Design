@@ -4,7 +4,25 @@
 .games-grid .poster img{object-fit:contain}
 .games-grid .cardmeta h3{font-size:20px;line-height:1.3}
 .games-download{display:inline-flex;align-items:center;min-height:44px;color:#68533d;text-decoration:underline;text-underline-offset:4px;font-size:12px}
+.games-gallery-two-toolbar{margin-top:clamp(20px,4vw,54px)}
+.games-banner-grid{max-width:1600px;margin:auto;padding:0 clamp(18px,5vw,76px) 100px;columns:3 300px;column-gap:18px}
+.banner-card{display:inline-block;width:100%;margin:0 0 28px;break-inside:avoid}
+.banner-button{display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left}
+.banner-button:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+.banner-frame{position:relative;overflow:hidden;background:var(--line);border:1px solid var(--line)}
+.banner-frame img{display:block;width:100%;height:auto}
+.banner-frame:after{content:"VIEW BANNER  ↗";display:grid;place-items:center;position:absolute;inset:0;background:#09130ac2;color:white;font-size:11px;letter-spacing:.19em;opacity:0;transition:opacity .2s;pointer-events:none}
+.banner-card:hover .banner-frame:after,.banner-button:focus-visible .banner-frame:after{opacity:1}
+.banner-meta{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:14px 1px 0}
+.banner-meta h3{font-family:Georgia,serif;font-size:18px;font-weight:400;line-height:1.3;margin:0 0 5px;overflow-wrap:anywhere}
+.banner-meta p{margin:0;color:var(--muted);font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.banner-meta .num{display:grid;place-items:center;flex:0 0 auto;width:29px;height:29px;border:1px solid var(--line);border-radius:50%;color:var(--muted);font-size:10px}
+.banner-download{display:inline-flex;align-items:center;min-height:44px;color:#68533d;text-decoration:underline;text-underline-offset:4px;font-size:12px}
+.games-lightbox .other-image-viewport:not(.is-zoomed){grid-template:minmax(0,1fr)/minmax(0,1fr)}
 .games-lightbox .other-image-viewport img{max-height:100%;object-fit:contain}
 .games-lightbox .other-image-viewport.is-zoomed img{max-height:none}
 @media(max-width:1450px){#collection-tabs .tabs-inner{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:990px){.games-banner-grid{columns:2 260px}}
+@media(max-width:620px){.games-banner-grid{columns:1}.games-gallery-two-toolbar{margin-top:10px}}
 @media(max-width:700px){#collection-tabs .tabs-inner{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.banner-frame:after{transition:none}}
